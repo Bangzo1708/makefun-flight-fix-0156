@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aurora Runway: Dusk Courier</title>
+<style>
+  html, body { margin: 0; height: 100%; background: #10142e; overflow: hidden; }
+  #sky-canvas { display: block; width: 100vw; height: 100vh; }
+  #fallback-note {
+    position: fixed; inset: auto 12px 10px auto; color: #cfd8ff;
+    font: 12px/1.4 system-ui, sans-serif; opacity: .65; pointer-events: none;
+  }
+</style>
+</head>
+<body>
+<canvas id="sky-canvas" width="1280" height="720"></canvas>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
